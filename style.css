@@ -1,0 +1,49 @@
+/*Задание 1*/
+body {
+    background-color: #F8FAFC;
+}
+
+h1 {
+    color: #7C3AED;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* карточка*/
+.profile-card {
+    background-color: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+}
+
+/*аватарка: просто круг*/
+.avatar {
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    background-color: #7C3AED;
+    color: white;
+    font-size: 28px;
+    margin: 0 auto;
+}
+
+/*кнопка*/
+.btn {
+    background-color: #7C3AED;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+/*синий цвет из этого файла*/
+.experiment {
+    color: blue;
+}

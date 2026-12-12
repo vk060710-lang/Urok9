@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Практические задания: CSS</title>
+    <!--подключение внешнего файла стилей-->
+    <link rel="stylesheet" href="style.css">
+
+    <!--стиль внутри тега <style> (зелёный)-->
+    <style>
+        .experiment {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+<h1>Практические задания по CSS</h1>
+<p>Эта страница оформлена с помощью внешнего файла style.css.</p>
+<!карточка профиля-->
+<h2>Задание 2. Карточка профиля</h2>
+<div class="profile-card">
+    <div class="avatar">АИ</div>
+    <h3 class="name">Полина Кондратюк Кондрашева</h3>
+    <p class="class-name">10 а класс</p>
+    <button class="btn" type="button">Написать сообщение</button>
+</div>
+
+<!-- конфликт приоритетов -->
+<h2>Задание 3. Конфликт приоритетов</h2>
+<p class="experiment">Какого цвета этот абзац?</p>
+<p class="experiment" style="color: red;">А этот, с инлайновым стилем?</p>
+
+</body>
+</html>
